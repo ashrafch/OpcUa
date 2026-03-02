@@ -1,0 +1,41 @@
+IP OPC_PLC :192.168.2.10:4840 
+
+C:\Users\PULSAR ENGINEERING\Desktop\OpcUa>python opcua_tester.py
+cryptography is not installed, use of crypto disabled
+cryptography is not installed, use of crypto disabled
+=== OPC UA Tester Interattivo ===
+Suggerimento: il formato classico è 192.168.2.10:4840 oppure opc.tcp://192.168.2.10:4840
+
+Menu:
+  1) Aggiungi endpoint
+  2) Elenca endpoint
+  3) Testa un endpoint
+  4) Testa tutti gli endpoint
+  q) Esci
+Seleziona un'opzione: 1
+Inserisci endpoint (es. 192.168.2.10:4840): 192.168.2.10:4840
+Aggiunto: opc.tcp://192.168.2.10:4840
+
+Menu:
+  1) Aggiungi endpoint
+  2) Elenca endpoint
+  3) Testa un endpoint
+  4) Testa tutti gli endpoint
+  q) Esci
+Seleziona un'opzione: 3
+Seleziona l'endpoint da testare:
+  1) opc.tcp://192.168.2.10:4840
+Numero: 1
+
+Test connessione a: opc.tcp://192.168.2.10:4840
+   TCP FAIL → [WinError 10061] No connection could be made because the target machine actively refused it
+[FAIL] Endpoint: opc.tcp://192.168.2.10:4840
+      Connessione OPC UA impossibile perché la porta non è raggiungibile.
+
+Menu:
+  1) Aggiungi endpoint
+  2) Elenca endpoint
+  3) Testa un endpoint
+  4) Testa tutti gli endpoint
+  q) Esci
+Seleziona un'opzione:
